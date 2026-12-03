@@ -84,7 +84,7 @@ dev = [
 
 [[package]]
 name = "agentenv-framework"
-version = "0.9.1573"
+version = "0.9.1666"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "a2a-sdk" },
@@ -110,23 +110,23 @@ dependencies = [
     { name = "tzdata" },
     { name = "uvicorn" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/f4/8c/2f98fc778c80bc3b3e7467ca06cef9e9e4cf7b68d703367f2d7c43f80300/agentenv_framework-0.9.1573.tar.gz", hash = "sha256:1e06b24e94737ef1a1dbff6e60867e27d4859136c4caa41e6452e0273f803038", size = 7718825, upload-time = "2026-11-18T23:28:19.327Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/3a/c2/f5de37e904f1ea2ef95104aa98e9f9a64b52f08826747250373fc3adc9b8/agentenv_framework-0.9.1666.tar.gz", hash = "sha256:49f033875677e65cf5f36106cc68401edeb77809d7162739def04df9d4945d91", size = 11506128, upload-time = "2026-11-30T04:21:44.972Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c3/5c/177ab518b6f31713b5eed8f9d45e8223f2eb41f91650574da7dfd9d0d99c/agentenv_framework-0.9.1573-py3-none-any.whl", hash = "sha256:13c5f0c70f8c0e4b09dd7ce63d1871b850d9ee92bdb620e07da4c2da288a0a57", size = 4507120, upload-time = "2026-11-18T23:28:16.841Z" },
+    { url = "https://files.pythonhosted.org/packages/fd/45/2ebd465088f33c301698a7c251c5ed3a481071b8da8a1026411f3d4745ee/agentenv_framework-0.9.1666-py3-none-any.whl", hash = "sha256:720a8b55ae8e2e738aa40280096b79505246d550a6e6a63c46988c9505d3bc82", size = 5049975, upload-time = "2026-11-30T04:21:42.952Z" },
 ]
 
 [[package]]
 name = "agentenv-framework-protocol"
-version = "0.1.588"
+version = "0.1.681"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "httpx" },
     { name = "pydantic" },
     { name = "starlette" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5d/56/d169370c85b91b09d1ebb77697ae6380bceac3b96e70f97d8852cf3528bc/agentenv_framework_protocol-0.1.588.tar.gz", hash = "sha256:ccdfb8067998c4d24949cf5afef7f745835ce7f2d1484e599978d43ff33698fc", size = 844001, upload-time = "2026-11-18T23:21:12.104Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/af/aa/35984ed2a31f7e2b7340d20f12bea00e5f03762b1d6b79dc9d7bb4fe2fd5/agentenv_framework_protocol-0.1.681.tar.gz", hash = "sha256:f19a7fb9e6a8f0088280076f1c338eea8407b712f3775986009d9926eb7258ef", size = 984772, upload-time = "2026-11-30T04:13:52.663Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ac/48/bb6c0952a86e9ce3491e5b7eeb0a6f72ae10c749da4f709960e02885f8b9/agentenv_framework_protocol-0.1.588-py3-none-any.whl", hash = "sha256:e2eaa3b7e139b967e73cf148f0caab7bca295dc0523473e73beeef2e6f787ae0", size = 559622, upload-time = "2026-11-18T23:21:10.36Z" },
+    { url = "https://files.pythonhosted.org/packages/c3/a8/6774e5c7b008f13de5e49cc37428dfb546622b59e7940459efb0295f0266/agentenv_framework_protocol-0.1.681-py3-none-any.whl", hash = "sha256:6f545c326c0ca8e8196a1beac6f3af8a23215ba992f2650f7be92a3aa849ed85", size = 645115, upload-time = "2026-11-30T04:13:51.241Z" },
 ]
 
 [package.optional-dependencies]
